@@ -16,7 +16,7 @@ Open up the javascript console within your browser, and find the javascript _Con
 
 First parameter is the key code. See [javascript key codes](http://www.javascriptkeycode.com/) for some reference codes, and to press a key and get the key code of that key.
 
-The third parameter is the action you want executed (see [Add action|Add-Action]), and note that the shortcut key added to the action is just for presentation. 
+The third parameter is the action you want executed (see [[Add action|Add-Action]]), and note that the shortcut key added to the action is just for presentation. 
 
 The second and fourth parameter are to indicate if the <kbd>ctrl</kbd> or <kbd>Shift</kbd> modifiers are to be used. A value of `!0` requires that modifier, whilst `!1` indicates it isn't used.  
 
