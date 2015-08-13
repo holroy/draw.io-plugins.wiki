@@ -14,7 +14,7 @@ Open up the javascript console within your browser, and find the javascript _Con
 
 ## Parameters of `ui.keyHandler.bindAction()`
 
-First parameter is the key code. See [javascript key codes](//www.javascriptkeycode.com/) for some reference codes, and to press a key and get the key code of that key.
+First parameter is the key code. See [javascript key codes](http://www.javascriptkeycode.com/) for some reference codes, and to press a key and get the key code of that key.
 
 The third parameter is the action you want executed (see [Add action|Add-Action]), and note that the shortcut key added to the action is just for presentation. 
 
