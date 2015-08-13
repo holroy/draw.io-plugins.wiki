@@ -11,3 +11,4 @@ The procedure to follow is:
 * Copy the _Production_ link box, and use this as the plugin link
 * Do note that you need to make a new link, if the file is updated
 
+<sub>This procedure is partly based upon [Link and execute external JavaScript file hosted on GitHub](http://stackoverflow.com/questions/17341122/link-and-execute-external-javascript-file-hosted-on-github)</sub>
